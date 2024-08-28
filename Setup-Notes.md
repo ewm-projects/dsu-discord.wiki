@@ -27,3 +27,8 @@ Virtual Env
 
 Starting the API: 
 - `fastapi dev src/main.py`
+
+## Web
+
+Setup
+- `npx create-next-app@latest`
