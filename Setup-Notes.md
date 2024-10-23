@@ -31,4 +31,4 @@ Starting the API:
 ## Web
 
 Setup
-- `npx create-next-app@latest`
+- `npx sv create my-app`
