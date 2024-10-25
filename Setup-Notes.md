@@ -32,3 +32,16 @@ Starting the API:
 
 Setup
 - `npx sv create my-app`
+
+## Docker
+
+**API**
+- create `.dockerignore`
+- create `Dockerfile`
+
+**Web**
+- create `.dockerignore`
+- create `Dockerfile`
+- Modify `vite.config.js`
+- Create `vite.config.docker.js` for Dockerfile
+- Add command in `package.json` that uses `vite.config.docker.js`
