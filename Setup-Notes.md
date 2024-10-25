@@ -34,6 +34,11 @@ Setup
 - `npx sv create my-app`
 
 ## Docker
+**Compose Commands**
+- dev: `docker compose up --build`
+- dev w/hot-reload: `docker compose up --build --watch`
+- shutdown: `docker compose down`
+- shutdown & remove storage: `docker compose down -v`
 
 **API**
 - create `.dockerignore`
